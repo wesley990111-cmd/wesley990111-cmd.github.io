@@ -1,0 +1,331 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fff;
+    background-image: url('../image/background.jpg');
+    background-size: 300px auto; 
+    background-position: center;
+    background-repeat: repeat;
+}
+
+/* nav */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 5%;
+    border-bottom: 1px solid #ddd;
+    background-color: white;
+}
+
+.navbar nav a {
+    text-decoration: none;
+    color: #333;
+    margin: 0 15px;
+    font-weight: bold;
+    border: 1px solid #ccc;
+    padding: 5px 15px;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+.navbar nav a:hover {
+    background-color: #e0e0e0;
+    border-color: #999;
+}
+
+.start-btn {
+    background: black;
+    color: white;
+    padding: 5px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.start-btn:hover {
+    background: #333;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* hero */
+.hero-section {
+    display: flex;
+    padding: 0;
+    align-items: stretch;
+}
+
+.hero-text {
+    flex: 1;
+    background-color: #fceea7;
+    padding: 60px 5%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hero-text h1 { 
+    font-size: 3rem; 
+    margin: 0 0 10px 0;
+    letter-spacing: 2px;
+}
+
+.hero-text h2 {
+    font-size: 1.3rem;
+    margin: 0 0 20px 0;
+    color: #333;
+}
+
+.hero-text p { 
+    max-width: 400px; 
+    color: #666;
+    line-height: 1.6;
+    font-size: 0.95rem;
+}
+
+.hero-btns button {
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: none;
+    margin-right: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+}
+
+.btn-black { 
+    background: black; 
+    color: white; 
+}
+
+.btn-black:hover {
+    background: #333;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.btn-white { 
+    background: white; 
+    border: 1px solid #999 !important; 
+    color: #333; 
+}
+
+.btn-white:hover {
+    background: #f0f0f0;
+    border-color: #333 !important;
+}
+
+.hero-image {
+    flex: 1;
+    overflow: hidden;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* card */
+.idol-list {
+    padding: 40px 6%;
+    background-image: url('../image/background.jpg');
+    background-size: 300px;
+    background-repeat: repeat;
+    background-position: center;
+}
+
+.idol-card {
+    display: flex;
+    align-items: center;
+    margin-bottom: 50px;
+    gap: 15px;
+    background: rgba(255, 255, 255, 0.7);
+    padding: 20px;
+    border-radius: 8px;
+    width: 1000px;
+    margin: 0 auto 40px;
+}
+
+/* 左右交錯排列 */
+.idol-card.reverse {
+    flex-direction: row-reverse;
+}
+
+.idol-card.reverse .idol-info {
+    text-align: left;
+}
+
+.idol-card img {
+    width: 180px;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 3px 3px 10px rgba(0,0,0,0.1);
+    flex-shrink: 0;
+}
+
+.idol-card a:last-child img {
+    width: 180px;
+    height: 180px;
+    margin-left: 150px;
+}
+
+.idol-card.reverse a:last-child img {
+    margin-left: 0;
+    margin-right: 150px;
+}
+
+.idol-info {
+    font-size: 1.15rem;
+    line-height: 1.9;
+    color: #333;
+}
+
+.idol-info p {
+    margin-right: 10px 0;
+}
+
+.idol-info strong {
+    color: #000;
+    font-weight: 700;
+}
+
+/* rwd */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 5%;
+    }
+
+    .navbar nav {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .navbar nav a {
+        margin: 0;
+        padding: 5px 12px;
+        font-size: 0.9rem;
+    }
+
+    .hero-section {
+        flex-direction: column;
+    }
+
+    .hero-text {
+        padding: 40px 5%;
+    }
+
+    .hero-text h1 {
+        font-size: 2rem;
+    }
+
+    .hero-text h2 {
+        font-size: 1.1rem;
+    }
+
+    .hero-text p {
+        font-size: 0.9rem;
+    }
+
+    .hero-btns button {
+        padding: 8px 15px;
+        margin-bottom: 8px;
+        font-size: 0.9rem;
+    }
+
+    .idol-card {
+        width: auto;
+        flex-direction: column !important;
+        margin: 0 auto 30px !important;
+        padding: 15px;
+        gap: 20px;
+    }
+
+    .idol-card.reverse {
+        flex-direction: column !important;
+    }
+
+    .idol-card.reverse .idol-info {
+        text-align: left;
+    }
+
+    .idol-card img {
+        width: 150px;
+        height: 200px;
+    }
+
+    .idol-info {
+        font-size: 1rem;
+        line-height: 1.7;
+    }
+
+    .idol-info p {
+        margin: 6px 0;
+    }
+
+    .idol-list {
+        padding: 30px 5%;
+    }
+}
+
+@media (max-width: 480px) {
+    .navbar nav a {
+        margin: 0;
+        padding: 4px 10px;
+        font-size: 0.8rem;
+    }
+
+    .start-btn {
+        padding: 4px 15px;
+        font-size: 0.85rem;
+    }
+
+    .hero-text {
+        padding: 30px 4%;
+    }
+
+    .hero-text h1 {
+        font-size: 1.5rem;
+    }
+
+    .hero-text h2 {
+        font-size: 1rem;
+    }
+
+    .hero-text p {
+        font-size: 0.85rem;
+        max-width: 100%;
+    }
+
+    .hero-btns button {
+        padding: 6px 12px;
+        font-size: 0.85rem;
+        margin-right: 5px;
+    }
+
+    .idol-card {
+        margin: 0 auto 20px !important;
+        padding: 12px;
+        gap: 15px;
+    }
+
+    .idol-card img {
+        width: 120px;
+        height: 160px;
+    }
+
+    .idol-info {
+        font-size: 0.95rem;
+        line-height: 1.6;
+    }
+
+    .idol-list {
+        padding: 20px 4%;
+    }
+}
